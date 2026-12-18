@@ -1,1 +1,10 @@
+*DESeq2*
 
+Differential gene expression between obese and normal-weight samples was analyzed using DESeq2.
+
+Gene counts were normalized, and gene-specific dispersions were estimated. Due to the extremely low variability of the simulated data, the
+standard dispersion estimation procedure did not converge.
+
+A modified approach using gene-wise dispersion estimates was applied, followed by a Wald test.
+
+Results and normalized counts were exported for further analysis.
