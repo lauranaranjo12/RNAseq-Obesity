@@ -1,1 +1,9 @@
+*Comparison of DESeq2 and edgeR*
 
+Differential expression results obtained with DESeq2 and edgeR were compared across 37 genes.
+
+Common genes were identified, and their log2 fold changes and adjusted p-values were evaluated.
+
+Statistical significance was defined using an FDR threshold of 0.05 for both methods.
+
+A comparative table was generated to assess the consistency of differential expression results between DESeq2 and edgeR.
