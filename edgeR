@@ -1,12 +1,9 @@
 *edgeR*
 
-Differential gene expression results for the 37 genes
-were exported to a CSV file.
+Differential gene expression results for the 37 genes were exported to a CSV file.
 
-The most significant genes were identified using
-the Benjamini-Hochberg correction (FDR < 0.05)
+The most significant genes were identified using the Benjamini-Hochberg correction (FDR < 0.05)
 to account for multiple testing.
 
-This analysis allows the identification of genes
-showing statistically significant expression
+This analysis allows the identification of genes showing statistically significant expression
 differences between obese and normal-weight samples.
